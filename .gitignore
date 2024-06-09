@@ -2,7 +2,10 @@ node_modules
 build
 dist
 .next
-.env
 
 
 .nx/cache
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

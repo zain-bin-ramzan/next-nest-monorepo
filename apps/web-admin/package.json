@@ -1,11 +1,11 @@
 {
-  "name": "web-admin",
+  "name": "@autospace/web-admin",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3004",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev -p 3004",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
